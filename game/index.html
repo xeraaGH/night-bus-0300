@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Night Bus 03:00 — 5 fares, 4 hazards, 8 stops, zero sleep</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #070b16; height: 100%; }
+  body { display: flex; align-items: center; justify-content: center; font-family: "Courier New", monospace; }
+  #wrap { position: relative; }
+  canvas { display: block; width: min(96vw, 960px); height: auto; background: #0a0f1e;
+           border: 3px solid #1e293b; border-radius: 8px; image-rendering: auto; }
+  #hint { color: #64748b; text-align: center; font-size: 12px; margin-top: 8px; letter-spacing: 1px; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="960" height="640"></canvas>
+  <div id="hint">ARROWS / A D steer &nbsp;·&nbsp; SPACE honk &nbsp;·&nbsp; CLICK a lane &nbsp;·&nbsp; M mute &nbsp;·&nbsp; R restart</div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
